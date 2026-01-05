@@ -16,9 +16,9 @@ class ReactiveComponent extends Component
     {
         return <<<'HTML'
             <div style="border: 1px solid black; padding: 10px; margin: 10px;">
-                Timestamp: {{ now() }} <br>
-                Value 1: {{ $this->prop1 }} <br>
-                Value 2: {{ $this->prop2 }}
+                Last Rendered: {{ now() }} <br>
+                Value 1: {{ $this->prop1 }} (not reactive)<br>
+                Value 2: {{ $this->prop2 }} (not reactive)
             </div>
         HTML;
     }
